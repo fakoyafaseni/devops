@@ -1,0 +1,31 @@
+Package Managers
+
+install package: rpm -i telnet.rpm --> install only a single package
+
+uninstall - rpm -e telnet 
+query package: rpm -q telnet
+
+Package installer with dependencies
+YUM
+yum install ansible  ---> This will install ansible with all its dependencies
+
+check list of repository available in a machine
+
+yum repolist
+
+ls /etc/yum.repos.d/
+
+
+yum list ansible
+
+yum remove ansible - uninstall
+
+yum --showduplicates list ansible
+
+install specific version
+
+yum install ansible-2.4.2.0
+
+
+check software version - rpm -qa | grep maven
+

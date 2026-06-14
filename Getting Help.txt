@@ -1,0 +1,21 @@
+Geeting Help
+
+where date is a command
+
+whatis date
+man date
+date --help
+
+
+apropos modpr
+
+
+Command to show home directory
+
+echo $HOME
+
+
+Make multiple directory at one
+
+mkdir -p /home/bob/fish/salmon
+This command will create fish directory and add another directory salmon inside of it

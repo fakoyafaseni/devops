@@ -1,0 +1,20 @@
+Working with files
+
+open file: vi index.html
+switch to the insetrt mode: type i and enter
+switch out of insert mode: Esc key
+
+delete - x or 
+delete whole lines: dd
+copy and paster: yy and past: p
+strl u or d button   - - -to scroll
+command :
+save :w
+quit: :q
+save and quit: :wq
+undo the change - u
+redo the change - ctrl + r
+
+search: /target words and n key to move cursor
+
+short cut to move files arounf

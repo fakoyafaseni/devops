@@ -1,0 +1,96 @@
+Linux Basic Commands
+
+pwd - present working directory
+
+mkdir
+cd
+example---
+mkdir Asia
+cd Asia
+pwd
+
+
+mkdir India/mumbai
+
+mkdir -p india/mumbai
+
+go up a directory --> cd .. or cd
+
+cd /home/michael
+
+Absolute and relative path
+
+absolute path
+cd /home/michael/asia
+
+note: root directory is denoted by a /
+
+pushd / popd
+this remember the current workoing directory before changing to the specified directory
+
+pushd /etc
+cd a
+cd b
+cd c
+popd to go back to the /etc
+
+
+
+Moving and renaming directories and files
+
+mv sourcePart destinationPart
+
+mv /home/michael/lagos /home/michael/nigeria/ --> this would move lagos to nigeria
+
+Rename directory
+
+mv asia/india/Lagoss asia/india/Lagos --> this will rename Lagoss to Lagos in the destination directory
+
+
+Copy files
+
+cp -r Asia/india/mumbai/city.txt africa/egypt/cairo
+
+delete files
+
+rm europe/uk/london/spurs.txt
+rm -r /home/bob/reptile ---> for folder
+
+Create files and add data to it
+
+cat city.txt --> this will print the file name
+
+Add lines of text
+
+cat > city.txt
+type in your files
+
+and use ctrl d to save and exit
+
+
+create a new file
+
+touch filename.txt
+touch /home//fash/filename.txt
+
+
+more file.txt
+/ to search for text in a search
+
+less file.txt --> show content of files
+
+
+to get more details about a file or directories
+
+ls -l
+
+show hidden files
+
+ls -a
+
+
+ls -lt --> show files in order created
+
+ls -ltr --> show files from oldest to newest
+
+

@@ -1,0 +1,27 @@
+Services in Linux
+
+
+start service
+service httpd start or systemctl start httpd
+
+systemctl stop httpd
+
+systemctl status httpd
+
+system enable httpd - - > start on system start up
+
+system disable httpd --> disable on system start up
+
+HOW TO CONFIGURE SYSTEMD
+
+/etc/systemd/system
+
+my_app.service
+
+[Service]
+ExecStart =/usr/bin/python3 /opt/code/my_app.py
+
+
+Systemctl daemon-reload
+systemctl start my_app
+

@@ -1,0 +1,14 @@
+Download files from the internet
+
+
+
+curl TARGET URL -O desired file name
+wget TARGET URL -O desired file name
+
+
+
+Chak OS Version
+
+ls /etc/*release*
+cat /etc/*release*
+

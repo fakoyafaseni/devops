@@ -1,0 +1,35 @@
+Shell types
+
+Bourne shell (sh)
+bourne again shell (bash)
+z shell (zsh)
+
+
+To know the TYPES OF SHELL BEING USED
+echo $SHELL
+
+To switch types of shell
+
+chsh
+
+Bash shell features
+
+Environment Variables
+
+to check environment variables
+
+env
+
+to add and set environment variables
+
+export OFFICE=caleston
+
+PATH VARIABLE
+echo $PATH
+
+To check location of a software path variable
+
+which msOffice
+ To add software to path variable
+ 
+ export PATH=$PATH:/opt/obs/bin

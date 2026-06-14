@@ -1,0 +1,9 @@
+User accounts
+
+whoami
+id
+su aparna - switch users
+ls /root
+Perform actions that can only be done by a root user
+sudo ls /root --> gives a regular user an admin priviledges
+

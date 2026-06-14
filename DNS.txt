@@ -1,0 +1,50 @@
+DNS
+
+192.168.1.10 system a 
+
+192.168.1.11 system b
+
+To give the other systems an alias db or any name.
+This is known as name resolution
+
+cat >> /etc/hosts file and add the following
+
+192.168.1.11 db
+
+DNS SERVER.
+This can be used to host the alias name of various machines and then
+
+To update dns server, you need to update the following file
+cat /etc/resolv.conf
+
+nameserver 192.168.1.100
+
+Note: the system check from the local host file first before checking the dns server
+/etc/hosts
+
+/etc/nsswitch.conf >> This is where you configured where a system should check first
+
+in the DNS server cat /etc/resolv.conf, you can forward any unknown ip to 8.8.8.8
+
+By adding forward all 8.8.8.8
+
+
+To customer names of the websites for internal users
+
+
+etc/resolv.conf,
+search mycompany.com
+
+
+Record Types
+
+
+
+nslookup - to query hostname for dns server. but it does not consider entry in the local etc/hosts file.
+
+
+dig www.google.com
+
+
+ou tried to add the entry 127.0.0.1 www.google.com directly as a command, which doesn't modify the /etc/hosts file. Instead, you need to append that line to the file using tee with sudo, like this:
+echo "127.0.0.1 www.google.com" | sudo tee -a /etc/hosts

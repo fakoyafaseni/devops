@@ -1,0 +1,77 @@
+JAVA
+
+Visit the Java Development Kit Archive.
+Scroll down and locate the Java GA 20 section.
+Beside Linux/x64, right-click the .tar.gz download link and choose “Copy link address.”
+SSH into the app01 server using:
+ssh bob@app01
+Use the curl command to download the JDK archive directly into /opt:
+sudo curl https://download.java.net/java/GA/jdk20/bdc68b4b9cbc4ebcb30745c85038d91d/36/GPL/openjdk-20_linux-x64_bin.tar.gz \
+--output /opt/openjdk-20_linux-x64_bin.tar.gz
+Ensure that you replace the URL with the one you copied earlier or execute the command directly.
+
+Extract the JDK archive into /opt:
+sudo tar -xf /opt/openjdk-20_linux-x64_bin.tar.gz -C /opt/
+Verify the installation by checking the version:
+/opt/jdk-20*/bin/java -version
+
+
+
+Set the PATH variable using the following command:
+
+export PATH=$PATH:/opt/jdk-20/bin
+
+
+COMPILE
+javac MyClass.java
+
+to run
+java MyClass
+
+to document
+
+cd /opt/app/; javadoc -d doc MyClass.java
+
+this convert the file into a MyClass.class file.
+
+
+PACKAGING JAVA FILE
+
+jar cf MyApp.jar class1.class class2.class class3.class
+
+This generate
+
+Manifest.mf file inside meta-inf/manifest.mf
+
+main class will be setup in the manifest file
+
+Main-Class: MyClass (this is where the java main file is residule)
+
+DOcumentaing java
+
+javadoc -d doc MyClass.java
+
+BUILD TOOLS
+Automating building of Java application
+build.xml
+
+- ANT
+
+ant
+or you use
+
+ant jar compile ====to build onliy the jar file and compile alone
+
+
+INSTALL ANT
+
+sudo yum install -y ant
+
+
+INSTALL MAVEN
+sudo yum install -y maven
+
+package app using maven --> sudo mvn package
+execute the app - java -cp /opt/maven/my-app/target/my-app-1.0-SNAPSHOT.jar com.mycompany.app.App
+
+

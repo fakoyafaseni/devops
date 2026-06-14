@@ -1,0 +1,40 @@
+ip link - list and modify interfaces on the host
+The ip command in Linux is used to configure and manage network interfaces, IP addresses, and routing
+
+
+
+location 1
+commands to add ip to different machines
+ip addr add 192.168.1.10/24 dev eth0
+ip addr add 192.168.1.11/24 dev eth0
+
+with this, both will be able to ping each other
+
+
+Location 2
+location 1
+commands to add ip to different machines
+ip addr add 192.168.2.10/24 dev eth0 system a
+ip addr add 192.168.2.11/24 dev eth0 system b
+
+BOTH LOCATION WOULD BE JONED USING A ROUTER
+
+192.168.1.1 system c
+192.168.2.1 system d
+
+route
+
+ip route add 192.168.2.0/24 via 192.168.1.1
+
+These routing will have to be configured on all the systems so they can talk to each other.
+
+TO CONNECT THEM TO THE ITERNET
+
+Connect the router to internet
+
+ip route add default via 192.168.2.1
+
+
+
+
+
